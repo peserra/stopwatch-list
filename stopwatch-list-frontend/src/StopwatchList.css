@@ -1,0 +1,94 @@
+/* StopwatchList.css - Styles for the StopwatchList and Stopwatch components */
+
+.stopwatch-list-container {
+  width: 100%;
+  margin: 40px auto;
+  padding: 24px;
+  background: #f8fafc;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  box-sizing: border-box;
+}
+
+
+.stopwatch-list-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.stopwatch-list-container li {
+  margin-bottom: 0;
+  /* Remove margin, use grid gap instead */
+}
+
+.stopwatch {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 20px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s;
+}
+
+.stopwatch:hover {
+  box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+}
+
+.stopwatch p {
+  font-size: 1.1rem;
+  color: #2563eb;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.stopwatch-time {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.stopwatch button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  margin: 0 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.stopwatch button:hover {
+  background: #1e40af;
+}
+
+
+@media (max-width: 1000px) {
+  .stopwatch-list-container ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .stopwatch-list-container {
+    padding: 10px;
+  }
+  .stopwatch-list-container ul {
+    grid-template-columns: 1fr;
+  }
+  .stopwatch {
+    padding: 12px 6px;
+  }
+  .stopwatch-time {
+    font-size: 1.3rem;
+  }
+}
