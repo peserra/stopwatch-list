@@ -17,6 +17,7 @@ function Stopwatch({ name }: IStopwatchProps) {
         }  
         return () => clearInterval(interval);
     }, [running]);
+    
     return (
         <div className="stopwatch">
             <p>{name}</p>
